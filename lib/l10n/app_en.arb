@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appName": "4PDA's Terms of Use",
+  "@appName": {
+    "description": "Application name"
+  },
+  "copied": "Copied",
+  "@copied": {
+    "description": "Message confirming terms were copied"
+  },
+  "about": "Created by AndyER03",
+  "@about": {
+    "description": "Developer's name shown in the About message"
+  }
+}
