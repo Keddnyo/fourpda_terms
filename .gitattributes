@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Mark Android native code as vendored (ignored by GitHub Linguist)
+android/** linguist-vendored
+
+# Mark Windows native code as vendored (ignored by GitHub Linguist)
+windows/** linguist-vendored
+
+# Mark Linux native code as vendored (ignored by GitHub Linguist)
+linux/** linguist-vendored
