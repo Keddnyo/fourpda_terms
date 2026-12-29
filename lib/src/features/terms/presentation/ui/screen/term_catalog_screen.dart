@@ -64,7 +64,7 @@ class TermCatalogScreen extends StatelessWidget {
 
                   // Loading indicator
                   if (categories == null) {
-                    return Center(child: CircularProgressIndicator());
+                    return const Center(child: CircularProgressIndicator());
                   }
 
                   return CustomScrollView(
