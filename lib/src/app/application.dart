@@ -10,7 +10,7 @@ class Application extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    home: TermCatalogScreen(),
+    home: const TermCatalogScreen(),
     onGenerateTitle: (context) => context.localizations.appName,
     theme: Theme.lightTheme,
     darkTheme: Theme.darkTheme,
