@@ -20,14 +20,17 @@ class TermController {
   /// Clears the selected terms when the clear button is tapped.
   void onClearButtonTap() => viewModel.clear();
 
-  /// Handles the copy button tap event, copying selected terms and clearing the selection.
+  /// Handles the copy button tap event,
+  /// copying selected terms and clearing the selection.
   void onCopyButtonTap({required void Function() onCopied}) {
     viewModel.copySelectedTerms(onCopied: onCopied); // Copy selected terms
     viewModel.clear(); // Clear the selection after copying
   }
 
   /// Handles the tap event on a term.
-  /// If in selection mode, toggles the term selection; otherwise, copies the term.
+  ///
+  /// If in selection mode, toggles the term selection;
+  /// otherwise, copies the term.
   void onTermTap(String term, {required void Function() onCopied}) {
     // Toggle selection if already in selection mode
     if (viewModel.hasSelectedTerms) {
