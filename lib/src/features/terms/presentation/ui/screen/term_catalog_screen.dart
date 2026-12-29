@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../../core/utils/localization/get_localizations.dart';
+import '../../../../../core/utils/l10n/get_localizations.dart';
 import '../../../../../shared/presentation/ui/snackbar.dart';
 import '../../../../../shared/presentation/ui/widget/selectable_list_tile.dart';
 import '../../../../../shared/presentation/ui/widget/sticky_header_sliver.dart';
