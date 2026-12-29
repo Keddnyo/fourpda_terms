@@ -93,7 +93,7 @@ class TermCatalogScreen extends StatelessWidget {
                                         controller.onTermLongPress(term),
                                   );
                                 },
-                                separatorBuilder: (_, _) => ThinDivider(),
+                                separatorBuilder: (_, _) => const ThinDivider(),
                                 itemCount: category.terms.length,
                               ),
                             ],
