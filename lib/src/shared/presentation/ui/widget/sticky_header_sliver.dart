@@ -8,17 +8,22 @@ class StickyHeaderSliver extends StatelessWidget {
   final String title;
 
   @override
-  Widget build(BuildContext context) => PinnedHeaderSliver(
-    child: Container(
-      decoration: BoxDecoration(
-        color: context.colorScheme.primaryContainer,
-        border: Border.symmetric(
-          horizontal: BorderSide(color: context.colorScheme.primary),
+  Widget build(BuildContext context) {
+    return PinnedHeaderSliver(
+      child: Container(
+        decoration: BoxDecoration(
+          color: context.colorScheme.primaryContainer,
+          border: Border.symmetric(
+            horizontal: BorderSide(color: context.colorScheme.primary),
+          ),
+        ),
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(4.0),
+            child: Text(title),
+          ),
         ),
       ),
-      child: Center(
-        child: Padding(padding: const EdgeInsets.all(4.0), child: Text(title)),
-      ),
-    ),
-  );
+    );
+  }
 }

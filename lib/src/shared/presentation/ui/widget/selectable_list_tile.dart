@@ -17,12 +17,14 @@ class SelectableListTile extends StatelessWidget {
   final VoidCallback? onLongPress;
 
   @override
-  Widget build(BuildContext context) => ListTile(
-    leading: Icon(isSelected ? Icons.check : Icons.arrow_right),
-    title: Text(title),
-    onTap: onTap,
-    onLongPress: onLongPress,
-    selected: isSelected,
-    selectedTileColor: context.colorScheme.secondaryContainer,
-  );
+  Widget build(BuildContext context) {
+    return ListTile(
+      leading: Icon(isSelected ? Icons.check : Icons.arrow_right),
+      title: Text(title),
+      onTap: onTap,
+      onLongPress: onLongPress,
+      selected: isSelected,
+      selectedTileColor: context.colorScheme.secondaryContainer,
+    );
+  }
 }

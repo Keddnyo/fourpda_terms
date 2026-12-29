@@ -9,13 +9,15 @@ class Application extends StatelessWidget {
   const Application({super.key});
 
   @override
-  Widget build(BuildContext context) => MaterialApp(
-    home: const TermCatalogScreen(),
-    onGenerateTitle: (context) => context.localizations.appName,
-    theme: Themes.theme,
-    darkTheme: Themes.darkTheme,
-    themeMode: Themes.themeMode,
-    localizationsDelegates: Localization.localizationDelegates,
-    supportedLocales: Localization.supportedLocales,
-  );
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: const TermCatalogScreen(),
+      onGenerateTitle: (context) => context.localizations.appName,
+      theme: Themes.theme,
+      darkTheme: Themes.darkTheme,
+      themeMode: Themes.themeMode,
+      localizationsDelegates: Localization.localizationDelegates,
+      supportedLocales: Localization.supportedLocales,
+    );
+  }
 }
