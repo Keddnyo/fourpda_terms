@@ -38,7 +38,7 @@ class TermCatalogScreen extends StatelessWidget {
                 leading: controller.isSelectionMode
                     ? IconButton(
                         onPressed: controller.onClearButtonTap,
-                        icon: Icon(Icons.close),
+                        icon: const Icon(Icons.close),
                       )
                     : null,
                 title: Text(
@@ -51,7 +51,7 @@ class TermCatalogScreen extends StatelessWidget {
                     IconButton(
                       onPressed: () =>
                           controller.onCopyButtonTap(onCopied: onTermsCopied),
-                      icon: Icon(Icons.copy),
+                      icon: const Icon(Icons.copy),
                     ),
                 ],
                 centerTitle: !controller.isSelectionMode,
