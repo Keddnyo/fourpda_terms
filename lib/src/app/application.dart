@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart' hide Theme;
+import 'package:material_ui/material_ui.dart';
 
 import '../core/utils/l10n/get_localizations.dart';
 import '../features/terms/presentation/ui/screen/term_catalog_screen.dart';
@@ -12,9 +12,9 @@ class Application extends StatelessWidget {
   Widget build(BuildContext context) => MaterialApp(
     home: const TermCatalogScreen(),
     onGenerateTitle: (context) => context.localizations.appName,
-    theme: Theme.lightTheme,
-    darkTheme: Theme.darkTheme,
-    themeMode: Theme.themeMode,
+    theme: Themes.theme,
+    darkTheme: Themes.darkTheme,
+    themeMode: Themes.themeMode,
     localizationsDelegates: Localization.localizationDelegates,
     supportedLocales: Localization.supportedLocales,
   );

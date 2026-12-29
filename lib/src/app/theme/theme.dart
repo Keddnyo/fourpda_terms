@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-class Theme {
-  static final ThemeData lightTheme = ThemeData();
+class Themes {
+  static final ThemeData theme = ThemeData();
 
   static final ThemeData darkTheme = ThemeData(
     brightness: Brightness.dark,
