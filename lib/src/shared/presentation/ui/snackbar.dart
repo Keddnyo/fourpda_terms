@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension Snackbar on BuildContext {
   void showSnackbar(String text) => ScaffoldMessenger.of(this)

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide Theme;
+import 'package:material_ui/material_ui.dart' hide Theme;
 
 import '../core/utils/localization/get_localizations.dart';
 import '../features/terms/presentation/ui/screen/term_catalog_screen.dart';

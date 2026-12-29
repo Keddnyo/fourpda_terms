@@ -16,6 +16,7 @@ dependencies:
   intl: any
   windows1251: ^2.0.1
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
