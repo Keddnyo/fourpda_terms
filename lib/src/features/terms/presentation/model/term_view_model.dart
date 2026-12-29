@@ -51,8 +51,6 @@ class TermViewModel extends ChangeNotifier {
     Clipboard.setData(ClipboardData(text: content));
 
     // Call the onCopied callback if provided
-    if (onCopied != null) {
-      onCopied();
-    }
+    if (onCopied != null) onCopied();
   }
 }
